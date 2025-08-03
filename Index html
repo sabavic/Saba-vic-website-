@@ -1,0 +1,85 @@
+DOCTYPE html><html lang="en">
+<head<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saba Vic Designs</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: #ffe6f0;
+      color: #333;
+      text-align: center;
+    }
+    header {
+      background-color: #ff3399;
+      padding: 20px 0;
+      color: white;
+    }
+    header i {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+    }
+    main {
+      padding: 40px 20px;
+    }
+    section {
+      background: white;
+      margin: 20px auto;
+      max-width: 600px;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #ff3399;
+    }
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+    .contact ul {
+      list-style: none;
+      padding: 0;
+    }
+    .contact li {
+      font-size: 18px;
+      margin: 10px 0;
+    }
+    .contact i {
+      margin-right: 10px;
+      color: #ff3399;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <i class="fas fa-pen-nib"></i>
+    <h1>Saba Vic Designs</h1>
+  </header>  <main>
+    <section>
+      <h2>Welcome to My Website</h2>
+      <p>This is a cool project I built from scratch. Feel free to explore and enjoy!</p>
+    </section><section>
+  <h2>About Me</h2>
+  <p>I’m a passionate creative who loves tech and design. This website is my little space to express myself and show my creativity. I enjoy building simple but powerful projects that people won’t forget in a hurry!</p>
+</section>
+
+<section class="contact">
+  <h2>Contact Me</h2>
+  <ul>
+    <li><i class="fas fa-envelope"></i> sabavic@email.com</li>
+    <li><i class="fas fa-phone"></i> +234 9059556592</li>
+    <li><i class="fab fa-instagram"></i> @saba_vic_designs</li>
+  </ul>
+</section>
+
+  </main>
+</body>
+</html>
